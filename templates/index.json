@@ -1,0 +1,51 @@
+{
+  "sections": {
+    "hero": {
+      "type": "varchas-hero",
+      "settings": {}
+    },
+    "marquee": {
+      "type": "varchas-marquee",
+      "settings": {}
+    },
+    "collection_grid": {
+      "type": "varchas-collection-grid",
+      "settings": {}
+    },
+    "product_grid": {
+      "type": "varchas-product-grid",
+      "settings": {}
+    },
+    "quote_strip": {
+      "type": "varchas-quote-strip",
+      "settings": {}
+    },
+    "brand_story": {
+      "type": "varchas-brand-story",
+      "settings": {}
+    },
+    "testimonials": {
+      "type": "varchas-testimonials",
+      "settings": {}
+    },
+    "lookbook": {
+      "type": "varchas-lookbook",
+      "settings": {}
+    },
+    "newsletter": {
+      "type": "varchas-newsletter",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "marquee",
+    "collection_grid",
+    "product_grid",
+    "quote_strip",
+    "brand_story",
+    "testimonials",
+    "lookbook",
+    "newsletter"
+  ]
+}
